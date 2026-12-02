@@ -37,6 +37,29 @@ namespace SportWinFormsApp1.Migrations
 
                     b.ToTable("Workouts");
                 });
+
+            modelBuilder.Entity("SportWinFormsApp1.Data.WorkoutInterval", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<double>("Avg")
+                        .HasColumnType("REAL");
+
+                    b.Property<double>("Max")
+                        .HasColumnType("REAL");
+
+                    b.Property<double>("Min")
+                        .HasColumnType("REAL");
+
+                    b.Property<int>("WorkoutId")
+                        .HasColumnType("INTEGER");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("WorkoutIntervals");
+                });
 #pragma warning restore 612, 618
         }
     }

@@ -1,6 +1,6 @@
 using SportWinFormsApp1.Data;
 using SportWinFormsApp1.modles.Activity;
-using SportWinFormsApp1.Servises;
+using SportWinFormsApp1.Service;
 using System.Diagnostics;
 using System.Reflection;
 using System.Runtime.Intrinsics.X86;
@@ -12,12 +12,14 @@ namespace SportWinFormsApp1
 {
     public partial class FormMain : Form
     {
-        private readonly WorkoutService _workoutService;
-        public FormMain(WorkoutService workoutService)
+        private readonly Service<Workout> _workoutService;
+        private readonly Service<WorkoutInterval> _workoutIntervalService;
+        public FormMain(Service<Workout> workoutService, Service<WorkoutInterval> workoutIntervalService)
         {
             InitializeComponent();
 
             _workoutService = workoutService;
+            _workoutIntervalService = workoutIntervalService;
 
             LoadWorkouts();
             var x = _workoutService.GetAll();
@@ -25,6 +27,10 @@ namespace SportWinFormsApp1
         private void LoadWorkouts()
         {
             workoutBindingSource.DataSource = _workoutService.GetAll();
+        }
+        private void LoadWorkoutIntervals(int workoutId)
+        {
+            workoutBindingSource1.DataSource = _workoutIntervalService.Get(x => x.WorkoutId == workoutId);
         }
         private void открытьФайлToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -45,54 +51,27 @@ namespace SportWinFormsApp1
                     MessageBox.Show($"Некорректный файл ({ex.Message})");
                     return;
                 }
-
-                _workoutService.Add(new Workout()
+                var workout = _workoutService.Add(new Workout
                 {
                     FileName = Path.GetFileName(openFileDialog1.FileName),
                     DateTime = Avg.DeviceLog.Header.DateTime,
                     Distance = Avg.DeviceLog.Header.Distance
                 });
+                var workoutIntervals = Avg.DeviceLog.Windows.Select(x => new WorkoutInterval
+                {
+                    WorkoutId = workout.Id,
+                    Avg = Math.Round((x.Window.HR.FirstOrDefault()?.Avg ?? 0) * 60, 1),
+                    Max = Math.Round((x.Window.HR.FirstOrDefault()?.Max ?? 0) * 60, 1),
+                    Min = Math.Round((x.Window.HR.FirstOrDefault()?.Min ?? 0) * 60, 1)
+                }).ToList();
+
+                foreach (var interval in workoutIntervals)
+                {
+                    _workoutIntervalService.Add(interval);
+                }
+
                 LoadWorkouts();
-
-                //listBox1.Items.Clear();
-                //listBox1.Items.Add($"Файл: {Path.GetFileName(openFileDialog1.FileName)}");
-                //double distanceMeters = Avg.DeviceLog.Header.Distance;
-                //DateTime DateTime = Avg.DeviceLog.Header.DateTime;
-
-                //// Переводим метры в километры 
-                //double distanceKm = distanceMeters / 1000.0;
-
-                //listBox1.Items.Add($"Время тренировки: {DateTime:dd.MM.yyyy HH:mm:ss}");
-                //listBox1.Items.Add($"Дистанция: {distanceKm:F2} км");
-
-                int lapNumber = 1;
-
-                foreach (var winItem in Avg.DeviceLog.Windows)
-                {
-                    var hr = winItem.Window?.HR?.FirstOrDefault();
-                    if (hr == null)
-                        continue;
-
-                    dataGridView1.Rows.Add(
-                        lapNumber,                              // Круг
-                        Math.Round((hr.Avg ?? 0) * 60, 1),      // Средний пульс
-                        Math.Round((hr.Max ?? 0) * 60, 1),      // Максимальный пульс
-                        Math.Round((hr.Min ?? 0) * 60, 1));     // Минимальный пульс
-
-                    lapNumber++;
-                }
-                foreach (var winItem in Avg.DeviceLog.Windows)
-                {
-                    if (winItem.Window?.HR != null && winItem.Window.HR.Count > 0)
-                    {
-                        var hr = winItem.Window.HR.First();
-
-
-
-
-                        lapNumber++;
-                    }
-                }
+                LoadWorkoutIntervals(workout.Id);
             }
         }
 
@@ -103,7 +82,7 @@ namespace SportWinFormsApp1
 
         private void dataGridView2_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
-            
+
             var workoutId = (int)dataGridView2.Rows[e.RowIndex].Cells[0].Value;
             var workout = _workoutService.GetById(workoutId);
 
@@ -116,6 +95,19 @@ namespace SportWinFormsApp1
 
 
             }
+
+            LoadWorkoutIntervals(workoutId);
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void workoutBindingSource1_CurrentChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

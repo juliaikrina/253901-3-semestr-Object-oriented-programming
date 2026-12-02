@@ -37,24 +37,24 @@
             listBox1 = new ListBox();
             contextMenuStrip1 = new ContextMenuStrip(components);
             dataGridView1 = new DataGridView();
+            workoutBindingSource1 = new BindingSource(components);
+            workoutBindingSource = new BindingSource(components);
+            label1 = new Label();
+            label2 = new Label();
+            dataGridView2 = new DataGridView();
+            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            FileName = new DataGridViewTextBoxColumn();
+            DateTime = new DataGridViewTextBoxColumn();
+            Distance = new DataGridViewTextBoxColumn();
             Круг = new DataGridViewTextBoxColumn();
             Avg = new DataGridViewTextBoxColumn();
             Max = new DataGridViewTextBoxColumn();
             Min = new DataGridViewTextBoxColumn();
-            label1 = new Label();
-            label2 = new Label();
-            dataGridView2 = new DataGridView();
-            workoutBindingSource = new BindingSource(components);
-            workoutBindingSource1 = new BindingSource(components);
-            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            fileNameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            dateTimeDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
-            Distance = new DataGridViewTextBoxColumn();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)workoutBindingSource).BeginInit();
             ((System.ComponentModel.ISupportInitialize)workoutBindingSource1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)workoutBindingSource).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
             SuspendLayout();
             // 
             // openFileDialog1
@@ -107,32 +107,23 @@
             // 
             // dataGridView1
             // 
+            dataGridView1.AutoGenerateColumns = false;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridView1.Columns.AddRange(new DataGridViewColumn[] { Круг, Avg, Max, Min });
-            dataGridView1.Location = new Point(32, 241);
+            dataGridView1.DataSource = workoutBindingSource1;
+            dataGridView1.Location = new Point(32, 337);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(530, 218);
             dataGridView1.TabIndex = 3;
             // 
-            // Круг
+            // workoutBindingSource1
             // 
-            Круг.HeaderText = "Круг";
-            Круг.Name = "Круг";
+            workoutBindingSource1.DataSource = typeof(Data.WorkoutInterval);
+            workoutBindingSource1.CurrentChanged += workoutBindingSource1_CurrentChanged;
             // 
-            // Avg
+            // workoutBindingSource
             // 
-            Avg.HeaderText = "Средний пульс";
-            Avg.Name = "Avg";
-            // 
-            // Max
-            // 
-            Max.HeaderText = "Максимальный пульс";
-            Max.Name = "Max";
-            // 
-            // Min
-            // 
-            Min.HeaderText = "Минимальный пульс";
-            Min.Name = "Min";
+            workoutBindingSource.DataSource = typeof(Data.Workout);
             // 
             // label1
             // 
@@ -147,7 +138,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(38, 207);
+            label2.Location = new Point(32, 302);
             label2.Name = "label2";
             label2.Size = new Size(101, 15);
             label2.TabIndex = 5;
@@ -155,23 +146,16 @@
             // 
             // dataGridView2
             // 
+            dataGridView2.AllowUserToAddRows = false;
             dataGridView2.AutoGenerateColumns = false;
             dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn, fileNameDataGridViewTextBoxColumn, dateTimeDataGridViewTextBoxColumn, Distance });
+            dataGridView2.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn, FileName, DateTime, Distance });
             dataGridView2.DataSource = workoutBindingSource;
             dataGridView2.Location = new Point(388, 55);
             dataGridView2.Name = "dataGridView2";
-            dataGridView2.Size = new Size(310, 139);
+            dataGridView2.Size = new Size(428, 246);
             dataGridView2.TabIndex = 6;
             dataGridView2.CellContentClick += dataGridView2_CellContentClick;
-            // 
-            // workoutBindingSource
-            // 
-            workoutBindingSource.DataSource = typeof(Data.Workout);
-            // 
-            // workoutBindingSource1
-            // 
-            workoutBindingSource1.DataSource = typeof(Data.Workout);
             // 
             // idDataGridViewTextBoxColumn
             // 
@@ -179,17 +163,17 @@
             idDataGridViewTextBoxColumn.HeaderText = "Id";
             idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
             // 
-            // fileNameDataGridViewTextBoxColumn
+            // FileName
             // 
-            fileNameDataGridViewTextBoxColumn.DataPropertyName = "FileName";
-            fileNameDataGridViewTextBoxColumn.HeaderText = "FileName";
-            fileNameDataGridViewTextBoxColumn.Name = "fileNameDataGridViewTextBoxColumn";
+            FileName.DataPropertyName = "FileName";
+            FileName.HeaderText = "FileName";
+            FileName.Name = "FileName";
             // 
-            // dateTimeDataGridViewTextBoxColumn
+            // DateTime
             // 
-            dateTimeDataGridViewTextBoxColumn.DataPropertyName = "DateTime";
-            dateTimeDataGridViewTextBoxColumn.HeaderText = "DateTime";
-            dateTimeDataGridViewTextBoxColumn.Name = "dateTimeDataGridViewTextBoxColumn";
+            DateTime.DataPropertyName = "DateTime";
+            DateTime.HeaderText = "DateTime";
+            DateTime.Name = "DateTime";
             // 
             // Distance
             // 
@@ -197,11 +181,35 @@
             Distance.HeaderText = "Distance";
             Distance.Name = "Distance";
             // 
+            // Круг
+            // 
+            Круг.DataPropertyName = "Id";
+            Круг.HeaderText = "Круг";
+            Круг.Name = "Круг";
+            // 
+            // Avg
+            // 
+            Avg.DataPropertyName = "Avg";
+            Avg.HeaderText = "Средний пульс";
+            Avg.Name = "Avg";
+            // 
+            // Max
+            // 
+            Max.DataPropertyName = "Max";
+            Max.HeaderText = "Максимальный пульс";
+            Max.Name = "Max";
+            // 
+            // Min
+            // 
+            Min.DataPropertyName = "Min";
+            Min.HeaderText = "Минимальный пульс";
+            Min.Name = "Min";
+            // 
             // FormMain
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(828, 485);
+            ClientSize = new Size(828, 579);
             Controls.Add(dataGridView2);
             Controls.Add(label2);
             Controls.Add(label1);
@@ -214,9 +222,9 @@
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
-            ((System.ComponentModel.ISupportInitialize)workoutBindingSource).EndInit();
             ((System.ComponentModel.ISupportInitialize)workoutBindingSource1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)workoutBindingSource).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -231,19 +239,24 @@
         private ListBox listBox1;
         private ContextMenuStrip contextMenuStrip1;
         private DataGridView dataGridView1;
-        private DataGridViewTextBoxColumn Круг;
-        private DataGridViewTextBoxColumn Avg;
-        private DataGridViewTextBoxColumn Max;
-        private DataGridViewTextBoxColumn Min;
         private Label label1;
         private Label label2;
         private DataGridView dataGridView2;
         private DataGridViewTextBoxColumn distanceKmDataGridViewTextBoxColumn;
         private BindingSource workoutBindingSource1;
         private BindingSource workoutBindingSource;
-        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn fileNameDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn dateTimeDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn fileNameDataGridViewTextBoxColumn1;
+        private DataGridViewTextBoxColumn dateTimeDataGridViewTextBoxColumn1;
+        private DataGridViewTextBoxColumn distanceDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn FileName;
+        private DataGridViewTextBoxColumn DateTime;
         private DataGridViewTextBoxColumn Distance;
+        private DataGridViewTextBoxColumn Круг;
+        private DataGridViewTextBoxColumn Avg;
+        private DataGridViewTextBoxColumn Max;
+        private DataGridViewTextBoxColumn Min;
     }
 }

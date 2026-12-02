@@ -14,7 +14,9 @@ namespace SportWinFormsApp1.Data
         public double Distance { get; set; }
 
         
-
     }
+
+   
+    
 }
 

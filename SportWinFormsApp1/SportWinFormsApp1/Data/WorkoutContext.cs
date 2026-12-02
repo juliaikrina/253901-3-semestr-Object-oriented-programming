@@ -10,7 +10,7 @@ namespace SportWinFormsApp1.Data
     public class WorkoutContext : DbContext
     {
         public DbSet<Workout> Workouts { get; set; }
-
+        public DbSet<WorkoutInterval> WorkoutIntervals { get; set; }
         public WorkoutContext(DbContextOptions<WorkoutContext> options)
             : base(options)
         {

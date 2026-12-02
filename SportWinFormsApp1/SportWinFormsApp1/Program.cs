@@ -1,8 +1,7 @@
-using Microsoft.Extensions.DependencyInjection;
-using SportWinFormsApp1.Data;
-using SportWinFormsApp1.Servises;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using SportWinFormsApp1.Data;
+using SportWinFormsApp1.Service;
 
 namespace SportWinFormsApp1
 {
@@ -17,15 +16,16 @@ namespace SportWinFormsApp1
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            ApplicationConfiguration.Initialize();
 
             var services = new ServiceCollection();
 
             services.AddDbContext<WorkoutContext>(options =>
                 options.UseSqlite("Data Source=workouts.db"));
-
-            services.AddTransient<WorkoutService>();
+            
+            //services.AddTransient<WorkoutIntervalService>();
+            //services.AddTransient<WorkoutService>();
             services.AddTransient<FormMain>();
+            services.AddTransient(typeof(Service<>));
 
             using var serviceProvider = services.BuildServiceProvider();
 
