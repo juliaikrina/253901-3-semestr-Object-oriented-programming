@@ -6,6 +6,8 @@ using System.Reflection;
 using System.Runtime.Intrinsics.X86;
 using System.Text.Json;
 using System.Windows.Forms;
+using SportWinFormsApp1.Extrension;
+
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace SportWinFormsApp1
@@ -18,6 +20,8 @@ namespace SportWinFormsApp1
         {
             InitializeComponent();
 
+            dataGridViewWorkout.ConfigureGrid<Workout>();
+            dataGridViewWorkoutInterval.ConfigureGrid<WorkoutInterval>();
             _workoutService = workoutService;
             _workoutIntervalService = workoutIntervalService;
 
@@ -83,7 +87,7 @@ namespace SportWinFormsApp1
         private void dataGridView2_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
-            var workoutId = (int)dataGridView2.Rows[e.RowIndex].Cells[0].Value;
+            var workoutId = (int)dataGridViewWorkout.Rows[e.RowIndex].Cells[0].Value;
             var workout = _workoutService.GetById(workoutId);
 
             if (workout != null)
@@ -106,6 +110,11 @@ namespace SportWinFormsApp1
         }
 
         private void workoutBindingSource1_CurrentChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FormMain_Load(object sender, EventArgs e)
         {
 
         }
