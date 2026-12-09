@@ -42,6 +42,15 @@
             label1 = new Label();
             label2 = new Label();
             dataGridViewWorkout = new DataGridView();
+            idDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            fileNameDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            dateTimeDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            distanceDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            idDataGridViewTextBoxColumn1 = new DataGridViewTextBoxColumn();
+            workoutIdDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            avgDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            maxDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
+            minDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewWorkoutInterval).BeginInit();
             ((System.ComponentModel.ISupportInitialize)workoutBindingSource1).BeginInit();
@@ -52,7 +61,7 @@
             // openFileDialog1
             // 
             openFileDialog1.FileName = "openFileDialog1";
-            openFileDialog1.Filter = "Json|*.json";
+            openFileDialog1.Filter = "Json|*.json|FIT|*.fit";
             // 
             // menuStrip1
             // 
@@ -101,6 +110,7 @@
             // 
             dataGridViewWorkoutInterval.AutoGenerateColumns = false;
             dataGridViewWorkoutInterval.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewWorkoutInterval.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn1, workoutIdDataGridViewTextBoxColumn, avgDataGridViewTextBoxColumn, maxDataGridViewTextBoxColumn, minDataGridViewTextBoxColumn });
             dataGridViewWorkoutInterval.DataSource = workoutBindingSource1;
             dataGridViewWorkoutInterval.Location = new Point(32, 337);
             dataGridViewWorkoutInterval.Name = "dataGridViewWorkoutInterval";
@@ -140,12 +150,67 @@
             dataGridViewWorkout.AllowUserToAddRows = false;
             dataGridViewWorkout.AutoGenerateColumns = false;
             dataGridViewWorkout.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewWorkout.Columns.AddRange(new DataGridViewColumn[] { idDataGridViewTextBoxColumn, fileNameDataGridViewTextBoxColumn, dateTimeDataGridViewTextBoxColumn, distanceDataGridViewTextBoxColumn });
             dataGridViewWorkout.DataSource = workoutBindingSource;
             dataGridViewWorkout.Location = new Point(362, 55);
             dataGridViewWorkout.Name = "dataGridViewWorkout";
             dataGridViewWorkout.Size = new Size(445, 221);
             dataGridViewWorkout.TabIndex = 6;
             dataGridViewWorkout.CellContentClick += dataGridView2_CellContentClick;
+            // 
+            // idDataGridViewTextBoxColumn
+            // 
+            idDataGridViewTextBoxColumn.DataPropertyName = "Id";
+            idDataGridViewTextBoxColumn.HeaderText = "Id";
+            idDataGridViewTextBoxColumn.Name = "idDataGridViewTextBoxColumn";
+            // 
+            // fileNameDataGridViewTextBoxColumn
+            // 
+            fileNameDataGridViewTextBoxColumn.DataPropertyName = "FileName";
+            fileNameDataGridViewTextBoxColumn.HeaderText = "FileName";
+            fileNameDataGridViewTextBoxColumn.Name = "fileNameDataGridViewTextBoxColumn";
+            // 
+            // dateTimeDataGridViewTextBoxColumn
+            // 
+            dateTimeDataGridViewTextBoxColumn.DataPropertyName = "DateTime";
+            dateTimeDataGridViewTextBoxColumn.HeaderText = "DateTime";
+            dateTimeDataGridViewTextBoxColumn.Name = "dateTimeDataGridViewTextBoxColumn";
+            // 
+            // distanceDataGridViewTextBoxColumn
+            // 
+            distanceDataGridViewTextBoxColumn.DataPropertyName = "Distance";
+            distanceDataGridViewTextBoxColumn.HeaderText = "Distance";
+            distanceDataGridViewTextBoxColumn.Name = "distanceDataGridViewTextBoxColumn";
+            // 
+            // idDataGridViewTextBoxColumn1
+            // 
+            idDataGridViewTextBoxColumn1.DataPropertyName = "Id";
+            idDataGridViewTextBoxColumn1.HeaderText = "Id";
+            idDataGridViewTextBoxColumn1.Name = "idDataGridViewTextBoxColumn1";
+            // 
+            // workoutIdDataGridViewTextBoxColumn
+            // 
+            workoutIdDataGridViewTextBoxColumn.DataPropertyName = "WorkoutId";
+            workoutIdDataGridViewTextBoxColumn.HeaderText = "WorkoutId";
+            workoutIdDataGridViewTextBoxColumn.Name = "workoutIdDataGridViewTextBoxColumn";
+            // 
+            // avgDataGridViewTextBoxColumn
+            // 
+            avgDataGridViewTextBoxColumn.DataPropertyName = "Avg";
+            avgDataGridViewTextBoxColumn.HeaderText = "Avg";
+            avgDataGridViewTextBoxColumn.Name = "avgDataGridViewTextBoxColumn";
+            // 
+            // maxDataGridViewTextBoxColumn
+            // 
+            maxDataGridViewTextBoxColumn.DataPropertyName = "Max";
+            maxDataGridViewTextBoxColumn.HeaderText = "Max";
+            maxDataGridViewTextBoxColumn.Name = "maxDataGridViewTextBoxColumn";
+            // 
+            // minDataGridViewTextBoxColumn
+            // 
+            minDataGridViewTextBoxColumn.DataPropertyName = "Min";
+            minDataGridViewTextBoxColumn.HeaderText = "Min";
+            minDataGridViewTextBoxColumn.Name = "minDataGridViewTextBoxColumn";
             // 
             // FormMain
             // 
@@ -190,5 +255,14 @@
         private BindingSource workoutBindingSource;
         private DataGridViewTextBoxColumn fileNameDataGridViewTextBoxColumn1;
         private DataGridViewTextBoxColumn dateTimeDataGridViewTextBoxColumn1;
+        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn1;
+        private DataGridViewTextBoxColumn workoutIdDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn avgDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn maxDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn minDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn idDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn fileNameDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn dateTimeDataGridViewTextBoxColumn;
+        private DataGridViewTextBoxColumn distanceDataGridViewTextBoxColumn;
     }
 }

@@ -140,3 +140,4 @@ C:\GetHab\253901-3-semestr-Object-oriented-programming\SportWinFormsApp1\SportWi
 C:\GetHab\253901-3-semestr-Object-oriented-programming\SportWinFormsApp1\SportWinFormsApp1\obj\Debug\net8.0-windows\ref\SportWinFormsApp1.dll
 C:\GetHab\253901-3-semestr-Object-oriented-programming\SportWinFormsApp1\SportWinFormsApp1\bin\Debug\net8.0-windows\workouts.db
 C:\GetHab\253901-3-semestr-Object-oriented-programming\SportWinFormsApp1\SportWinFormsApp1\obj\Debug\net8.0-windows\SportWinFormsApp1.FormMain.resources
+C:\GetHab\253901-3-semestr-Object-oriented-programming\SportWinFormsApp1\SportWinFormsApp1\bin\Debug\net8.0-windows\FitSDK.dll

@@ -3,28 +3,52 @@
   "WorkspaceRootPath": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\atributies\\columnwidthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\atributies\\columnwidthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\extrension\\datagridviewextrension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\extrension\\datagridviewextrension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\fitdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\fitdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\workoutreaderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\workoutreaderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\jsonreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\jsonreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\fitreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\fitreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\iworkoutreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\iworkoutreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\workoutdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\workoutdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\data\\workoutinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\data\\workoutinterval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\data\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\data\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\atributies\\columnwidthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\modles\\atributies\\columnwidthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\extrension\\datagridviewextrension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|solutionrelative:sportwinformsapp1\\extrension\\datagridviewextrension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{67CBDA1C-0564-433F-BF18-8CBE501A3F52}|SportWinFormsApp1\\SportWinFormsApp1.csproj|c:\\gethab\\253901-3-semestr-object-oriented-programming\\sportwinformsapp1\\sportwinformsapp1\\modles\\atributies\\columnvisibleattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -106,11 +130,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "WorkoutReaderFactory.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\WorkoutReaderFactory.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\WorkoutReaderFactory.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\WorkoutReaderFactory.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\WorkoutReaderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:40:41.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonReader.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\JsonReader.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\JsonReader.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\JsonReader.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\JsonReader.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA6wCwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:34:34.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FitReader.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\FitReader.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\FitReader.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\FitReader.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\FitReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:27:53.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IWorkoutReader.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\IWorkoutReader.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\IWorkoutReader.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\IWorkoutReader.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\IWorkoutReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:45:27.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FitData.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\FitData.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\FitData.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\FitData.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\FitData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:31:33.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkoutData.cs",
+              "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\WorkoutData.cs",
+              "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\WorkoutData.cs",
+              "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\WorkoutData.cs",
+              "RelativeToolTip": "SportWinFormsApp1\\modles\\WorkoutData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:29:21.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "FormMain.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\FormMain.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\FormMain.cs",
@@ -122,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Workout.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Data\\Workout.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Data\\Workout.cs",
@@ -130,25 +232,24 @@
               "RelativeToolTip": "SportWinFormsApp1\\Data\\Workout.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T17:26:52.334Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T17:26:52.334Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "FormMain.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\FormMain.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\FormMain.cs",
               "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\FormMain.cs",
               "RelativeToolTip": "SportWinFormsApp1\\FormMain.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAywHQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T15:59:44.959Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "WorkoutInterval.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Data\\WorkoutInterval.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Data\\WorkoutInterval.cs",
@@ -156,12 +257,11 @@
               "RelativeToolTip": "SportWinFormsApp1\\Data\\WorkoutInterval.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:55:43.938Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T16:55:43.938Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
               "Title": "DataGridViewExtrension.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Extrension\\DataGridViewExtrension.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Extrension\\DataGridViewExtrension.cs",
@@ -169,12 +269,11 @@
               "RelativeToolTip": "SportWinFormsApp1\\Extrension\\DataGridViewExtrension.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:57:00.857Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:57:00.857Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
               "Title": "ColumnWidthAttribute.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Atributies\\ColumnWidthAttribute.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Atributies\\ColumnWidthAttribute.cs",
@@ -182,12 +281,11 @@
               "RelativeToolTip": "SportWinFormsApp1\\modles\\Atributies\\ColumnWidthAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:39:44.354Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:39:44.354Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "ColumnVisibleAttribute.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Atributies\\ColumnVisibleAttribute.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Atributies\\ColumnVisibleAttribute.cs",
@@ -195,12 +293,11 @@
               "RelativeToolTip": "SportWinFormsApp1\\modles\\Atributies\\ColumnVisibleAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:43:49.689Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:43:49.689Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "ColumnTitleAttribute.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Atributies\\ColumnTitleAttribute.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Atributies\\ColumnTitleAttribute.cs",
@@ -208,24 +305,23 @@
               "RelativeToolTip": "SportWinFormsApp1\\modles\\Atributies\\ColumnTitleAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-08T15:19:31.125Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T15:19:31.125Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "Service.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Service\\Service.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Service\\Service.cs",
               "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Service\\Service.cs",
               "RelativeToolTip": "SportWinFormsApp1\\Service\\Service.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T08:10:49.449Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 29,
               "Title": "20261202094422_AddWorkoutIntervals.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261202094422_AddWorkoutIntervals.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261202094422_AddWorkoutIntervals.cs",
@@ -237,7 +333,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "WorkoutIntervalService.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Service\\WorkoutIntervalService.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Service\\WorkoutIntervalService.cs",
@@ -249,7 +345,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "HR.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Activity\\HR.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Activity\\HR.cs",
@@ -261,7 +357,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "Window.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Activity\\Window.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Activity\\Window.cs",
@@ -273,7 +369,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "WorkoutService.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Service\\WorkoutService.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Service\\WorkoutService.cs",
@@ -285,7 +381,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Program.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Program.cs",
@@ -297,7 +393,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "WorkoutContext.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Data\\WorkoutContext.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Data\\WorkoutContext.cs",
@@ -309,19 +405,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "WorkoutContextModelSnapshot.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\WorkoutContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\WorkoutContextModelSnapshot.cs",
               "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\WorkoutContextModelSnapshot.cs",
               "RelativeToolTip": "SportWinFormsApp1\\Migrations\\WorkoutContextModelSnapshot.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T08:05:17.858Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 22,
               "Title": "20261201171418_AddWorkoutable.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261201171418_AddWorkoutable.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261201171418_AddWorkoutable.cs",
@@ -333,7 +429,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 23,
               "Title": "20261124152804_MigrationInit.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261124152804_MigrationInit.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261124152804_MigrationInit.cs",
@@ -345,7 +441,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 27,
               "Title": "20261201161241_AddPulse.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261201161241_AddPulse.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261201161241_AddPulse.cs",
@@ -357,19 +453,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 28,
               "Title": "20261201162858_AddWorkoutLaps.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261201162858_AddWorkoutLaps.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261201162858_AddWorkoutLaps.cs",
               "ToolTip": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261201162858_AddWorkoutLaps.cs",
               "RelativeToolTip": "SportWinFormsApp1\\Migrations\\20261201162858_AddWorkoutLaps.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T16:28:58.225Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 24,
               "Title": "20261124174630_AddDistance.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\Migrations\\20261124174630_AddDistance.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\Migrations\\20261124174630_AddDistance.cs",
@@ -381,7 +477,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 25,
               "Title": "Header.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Activity\\Header.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Activity\\Header.cs",
@@ -393,7 +489,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 26,
               "Title": "ActivityModel.cs",
               "DocumentMoniker": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\modles\\Activity\\ActivityModel.cs",
               "RelativeDocumentMoniker": "SportWinFormsApp1\\modles\\Activity\\ActivityModel.cs",

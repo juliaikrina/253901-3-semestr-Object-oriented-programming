@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "VwejaTsxXh8=",
+  "dgSpecHash": "PdhVy5QDYCk=",
   "success": true,
   "projectFilePath": "C:\\GetHab\\253901-3-semestr-Object-oriented-programming\\SportWinFormsApp1\\SportWinFormsApp1\\SportWinFormsApp1.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ЮЛЯ\\.nuget\\packages\\garmin.fit.sdk\\21.223.0\\garmin.fit.sdk.21.223.0.nupkg.sha512",
     "C:\\Users\\ЮЛЯ\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\ЮЛЯ\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",
     "C:\\Users\\ЮЛЯ\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.3.3\\microsoft.codeanalysis.analyzers.3.3.3.nupkg.sha512",

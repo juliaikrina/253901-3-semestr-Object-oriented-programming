@@ -1,4 +1,6 @@
 using SportWinFormsApp1.Data;
+using SportWinFormsApp1.Extrension;
+using SportWinFormsApp1.modles;
 using SportWinFormsApp1.modles.Activity;
 using SportWinFormsApp1.Service;
 using System.Diagnostics;
@@ -6,8 +8,6 @@ using System.Reflection;
 using System.Runtime.Intrinsics.X86;
 using System.Text.Json;
 using System.Windows.Forms;
-using SportWinFormsApp1.Extrension;
-
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace SportWinFormsApp1
@@ -16,6 +16,7 @@ namespace SportWinFormsApp1
     {
         private readonly Service<Workout> _workoutService;
         private readonly Service<WorkoutInterval> _workoutIntervalService;
+        private readonly WorkoutReaderFactory _readerFactory;
         public FormMain(Service<Workout> workoutService, Service<WorkoutInterval> workoutIntervalService)
         {
             InitializeComponent();
@@ -24,6 +25,7 @@ namespace SportWinFormsApp1
             dataGridViewWorkoutInterval.ConfigureGrid<WorkoutInterval>();
             _workoutService = workoutService;
             _workoutIntervalService = workoutIntervalService;
+            _readerFactory = new WorkoutReaderFactory();
 
             LoadWorkouts();
             var x = _workoutService.GetAll();
@@ -38,46 +40,85 @@ namespace SportWinFormsApp1
         }
         private void открытьФайлToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if (openFileDialog1.ShowDialog() == DialogResult.OK)
+            if (openFileDialog1.ShowDialog() != DialogResult.OK)
+                return;
+
+            var fileName = openFileDialog1.FileName;
+
+            try
             {
-                ActivityModel Avg = null; // объявили снаружи try
+                IWorkoutReader reader =
+                    _readerFactory.Create(fileName);
 
-                try
-                {
-                    var fileName = openFileDialog1.FileName;
+                WorkoutData data =
+                    reader.Read(fileName);
 
-                    var content = File.ReadAllText(fileName);
+                var workout =
+                    _workoutService.Add(data.Workout);
 
-                    Avg = JsonSerializer.Deserialize<ActivityModel>(content);
-                }
-                catch (Exception ex)
+                foreach (var interval in data.Intervals)
                 {
-                    MessageBox.Show($"Некорректный файл ({ex.Message})");
-                    return;
-                }
-                var workout = _workoutService.Add(new Workout
-                {
-                    FileName = Path.GetFileName(openFileDialog1.FileName),
-                    DateTime = Avg.DeviceLog.Header.DateTime,
-                    Distance = Avg.DeviceLog.Header.Distance
-                });
-                var workoutIntervals = Avg.DeviceLog.Windows.Select(x => new WorkoutInterval
-                {
-                    WorkoutId = workout.Id,
-                    Avg = Math.Round((x.Window.HR.FirstOrDefault()?.Avg ?? 0) * 60, 1),
-                    Max = Math.Round((x.Window.HR.FirstOrDefault()?.Max ?? 0) * 60, 1),
-                    Min = Math.Round((x.Window.HR.FirstOrDefault()?.Min ?? 0) * 60, 1)
-                }).ToList();
+                    interval.WorkoutId = workout.Id;
 
-                foreach (var interval in workoutIntervals)
-                {
                     _workoutIntervalService.Add(interval);
                 }
 
                 LoadWorkouts();
                 LoadWorkoutIntervals(workout.Id);
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    $"Некорректный файл ({ex.Message})");
+            }
         }
+
+
+
+
+
+
+
+        //    if (openFileDialog1.ShowDialog() == DialogResult.OK)
+        //    {
+        //        ActivityModel Avg = null; // объявили снаружи try
+
+        //        try
+        //        {
+        //            var fileName = openFileDialog1.FileName;
+
+        //            var content = File.ReadAllText(fileName);
+
+        //            Avg = JsonSerializer.Deserialize<ActivityModel>(content);
+        //        }
+        //        catch (Exception ex)
+        //        {
+        //            MessageBox.Show($"Некорректный файл ({ex.Message})");
+        //            return;
+        //        }
+        //        var workout = _workoutService.Add(new Workout
+        //        {
+        //            FileName = Path.GetFileName(openFileDialog1.FileName),
+        //            DateTime = Avg.DeviceLog.Header.DateTime,
+        //            Distance = Avg.DeviceLog.Header.Distance
+        //        });
+        //        var workoutIntervals = Avg.DeviceLog.Windows.Select(x => new WorkoutInterval
+        //        {
+        //            WorkoutId = workout.Id,
+        //            Avg = Math.Round((x.Window.HR.FirstOrDefault()?.Avg ?? 0) * 60, 1),
+        //            Max = Math.Round((x.Window.HR.FirstOrDefault()?.Max ?? 0) * 60, 1),
+        //            Min = Math.Round((x.Window.HR.FirstOrDefault()?.Min ?? 0) * 60, 1)
+        //        }).ToList();
+
+        //        foreach (var interval in workoutIntervals)
+        //        {
+        //            _workoutIntervalService.Add(interval);
+        //        }
+
+        //        LoadWorkouts();
+        //        LoadWorkoutIntervals(workout.Id);
+        //    }
+        //}
 
         private void label1_Click(object sender, EventArgs e)
         {
